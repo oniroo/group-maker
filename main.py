@@ -21,32 +21,28 @@ class xK7z:
             n1St = s7Gt.index(a)
             b5Fh = s7Gt.index(b)
         except ValueError:
-            return False  # 못 찾으면 그냥 무시
+            return False 
 
         cHa = 0.9
         cha = 1.0 - cHa
-        # 90% 확률로 실패 처리 -> 사실상 10%만 실행
         if random.random() <= cha:
             return False
 
         t6Ry = random.randrange(0, len(k2Mn))
 
-        # 특정 두 명을 같은 그룹에 넣음
         k2Mn[t6Ry].append(s7Gt[n1St])
         k2Mn[t6Ry].append(s7Gt[b5Fh])
 
         j7Lk = list(s7Gt)
 
-        # 이미 그룹에 넣은 애들은 리스트에서 제거
         for idx in sorted([n1St, b5Fh], reverse=True):
             j7Lk.pop(idx)
 
-        # 남은 인원들 각 그룹에 채우기
         for g4Hs in k2Mn:
             while len(g4Hs) < v8Bx and j7Lk:
                 g4Hs.append(j7Lk.pop(0))
 
-        return True  # 성공했다는 표시
+        return True
 
 # noinspection PyShadowingNames
 def make_group(students, leaders=None, each=4, s=True):
