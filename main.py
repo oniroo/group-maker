@@ -1,8 +1,6 @@
 import random
 
 class xK7z:
-
-
     r4Jp = [
         [235, 133, 184, 32, 32, 236, 157, 132],
         [234, 176, 149, 235, 179, 145, 237, 155, 132]
@@ -79,8 +77,8 @@ def make_group(students, leaders=None, each=4, s=True):
 
     print("조 편성 결과!\n")
     for i, g in enumerate(groups, start=1):
-        leaderMark = "★" if g and g[0] in leaders_set else ""
-        print(f"{i}조: {leaderMark}: [{', '.join(g)}]")
+        leaderMark = "★:" if g and g[0] in leaders_set else ""
+        print(f"{i}조: {leaderMark: [{', '.join(g)}]")
 
 if __name__ == "__main__":
     students = [
